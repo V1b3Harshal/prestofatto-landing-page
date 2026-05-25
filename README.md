@@ -1,24 +1,55 @@
-# Prestofatto Bra
+# Prestofatto Pizzeria 🍕
 
-Sito statico per Prestofatto, pizzeria al taglio e gastronomia veloce in via Don Luigi Orione 45 a Bra.
+> A vibrant, inviting, and highly responsive static landing page for **Prestofatto** (Pizzeria al taglio & fast gastronomy in Bra, Italy), fully optimized for Cloudflare Pages.
 
-## File principali
+---
 
-- `index.html`: pagina one-page con hero, menu, specialità, orari, posizione e contatti.
-- `styles.css`: identita visuale derivata dal logo, layout responsive e stati del menu.
-- `script.js`: menu mobile, stato header, tab del menu e ticker delle proposte.
-- `404.html`: pagina di errore coerente con lo stile del sito.
-- `manifest.json`, `robots.txt`, `sitemap.xml`: supporto base per browser, crawler e SEO.
-- `assets/`: immagini locali usate nel sito.
+## 🔗 Live Links & Repository
 
-## Note progetto
+*   **Live Deployment URL:** [https://prestofatto.pages.dev](https://prestofatto.pages.dev)
+*   **GitHub Repository:** [https://github.com/V1b3Harshal/prestofatto-landing-page](https://github.com/V1b3Harshal/prestofatto-landing-page)
 
-Il sito usa solo HTML, CSS e JavaScript statici. Non richiede build, CDN o dipendenze esterne obbligatorie.
+---
 
-La palette riprende il logo Prestofatto: rosso aranciato, giallo caldo, nero marcato e superfici chiare. Le immagini sono quelle reali disponibili per il progetto; non sono stati aggiunti placeholder.
+## 🎯 Project Overview & Brand Identity
 
-Prima della pubblicazione definitiva, sostituire il dominio dimostrativo in `robots.txt` e `sitemap.xml` con l'URL reale di produzione.
+This website serves as a digital gateway for Prestofatto's gourmet slice shop and quick gastronomy. Designed to capture the energetic culinary atmosphere of the shop, it emphasizes speed, flavor, and daily specials.
 
-## Apertura locale
+### Core Visual & Functional Features:
+*   **Signature Color Palette:** Derived directly from the Prestofatto logo — utilizing warm reds, vibrant yellows, deep blacks, and spacious off-whites to trigger culinary interest.
+*   **Categorized Menu Tabs:** An interactive tab-switching layout allowing users to toggle seamlessly between pizza slices, stuffed focaccias, and gourmet daily dishes.
+*   **Live Open Indicator:** JavaScript scheduling logic that informs customers immediately whether the shop is open, closing soon, or closed based on their local time.
+*   **Proposals Marquee Ticker:** A dynamic text ticker showcasing hot daily specials and chef recommendations.
 
-Aprire `index.html` direttamente nel browser oppure servire la cartella con un server statico.
+---
+
+## 🛠️ Technology Stack & Optimization
+
+*   **Markup:** Pure semantic **HTML5** layout containing structured SEO tags, canonical definitions, OpenGraph metadata, and structured JSON-LD schemas.
+*   **Styling:** Custom responsive **CSS3** utilizing grids, flexbox, transitions, custom-tailored active menus, and full cross-device styling compatibility.
+*   **Logic:** Native **Vanilla JavaScript** (ES6+) governing menu category transitions, mobile drawers, and real-time schedule calculations.
+*   **PWA Assets:** Configured with a `manifest.json` and a full suite of custom favicon/app badges.
+*   **Deployment Setup:** Integrated with Cloudflare Pages via:
+    *   `wrangler.toml`: Configured to serve assets cleanly from the root directory.
+    *   `package.json`: Configured with a dummy build script to guarantee smooth automated builds.
+
+---
+
+## ⚙️ How to Run & Build
+
+### Local Preview
+Simply open `index.html` in your browser or run a lightweight static file server in the project directory.
+
+### Local Cloudflare Pages Emulation
+1. Run Wrangler dev server:
+   ```bash
+   npx wrangler pages dev .
+   ```
+
+---
+
+## ☁️ Cloudflare Pages Deploy Configuration
+
+*   **Framework preset:** `None`
+*   **Build command:** `npm run build` *(runs our lightweight echo script)*
+*   **Build output directory:** `/` *(or leave empty / default to root)*
