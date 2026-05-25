@@ -1,0 +1,8 @@
+{
+  "name": "prestofatto-landing-page",
+  "version": "1.0.0",
+  "description": "Static landing page for Prestofatto Pizzeria",
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  }
+}
